@@ -259,6 +259,59 @@ export const communityPosts = [
   },
 ] satisfies readonly CommunityPost[];
 
+const ndcCalabarGroupPhoto = {
+  src: "/brand/news/ndc-cross-river-candidates-meet-in-calabar-2.jpg",
+  width: 2048,
+  height: 2048,
+  alt: "Four NDC party members, including John Upan Odey, standing in front of the Nigeria Democratic Congress banner, three of them raising peace signs.",
+} as const satisfies CommunityImage;
+
+const ndcCrossRiverCandidatesCalabarPost = {
+  id: "ndc-cross-river-candidates-meet-in-calabar",
+  title:
+    "NDC Cross River Candidates Meet in Calabar, Reaffirm Commitment to Party Unity",
+  dateline: "12 December 2026",
+  body: [
+    "The Nigeria Democratic Congress (NDC) in Cross River State today, 12th December 2026, held a meeting of its candidates at the party's State Secretariat in Calabar.",
+    "The meeting was attended by the NDC Governorship Candidate, H.E. John Upan Odey, alongside the State Chairman, Chief Godwin Akpama and other party candidates representing various constituencies across the state.",
+    "The engagement provided an opportunity for meaningful discussions, alignment of priorities and renewed commitment to strengthening internal collaboration and party unity ahead of the 2027 general elections.",
+    "The meeting was fruitful, with discussions geared towards building a more coordinated party structure and fostering a shared sense of purpose among candidates across Cross River State.",
+    "One Party. One Purpose.",
+    "One people - One Cross River",
+    "A FRESH START IS HERE!",
+    "CROSS RIVER IS OK.",
+  ],
+  images: [
+    {
+      src: "/brand/news/ndc-cross-river-candidates-meet-in-calabar-1.jpg",
+      width: 1734,
+      height: 2048,
+      alt: "John Upan Odey in cream traditional attire and a black cap, standing with a party colleague in front of the Nigeria Democratic Congress banner.",
+    },
+    ndcCalabarGroupPhoto,
+    {
+      src: "/brand/news/ndc-cross-river-candidates-meet-in-calabar-3.jpg",
+      width: 1639,
+      height: 2048,
+      alt: "John Upan Odey with his arm around a party colleague in a red shirt holding notebooks, in front of the Nigeria Democratic Congress banner.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-candidates-meet-in-calabar-4.jpg",
+      width: 1750,
+      height: 2048,
+      alt: "John Upan Odey and a party colleague in blue traditional attire raising peace signs in front of the Nigeria Democratic Congress banner.",
+    },
+  ],
+  hashtags: [
+    "#JohnUpanOdey2027",
+    "#NDC",
+    "#CrossRiver2027",
+    "#AFreshStart",
+    "#OnePeopleOneCrossRiver",
+  ],
+  ogImage: ndcCalabarGroupPhoto,
+} as const satisfies CommunityPost;
+
 const pvcCollectionNotice = {
   id: "your-vote-your-power",
   title: "Your vote. Your power.",
@@ -299,6 +352,7 @@ const pvcCollectionNotice = {
 
 /** News index and story pages. Homepage community gallery stays on communityPosts. */
 export const newsPosts = [
+  ndcCrossRiverCandidatesCalabarPost,
   apcHasFailedNigeriansPost,
   pvcCollectionNotice,
   ...communityPosts.filter((post) => post.id !== apcHasFailedNigeriansPost.id),

@@ -350,8 +350,133 @@ const pvcCollectionNotice = {
   ],
 } as const satisfies CommunityPost;
 
+const ndcCrossRiverNorthFlagOffLeadPhoto = {
+  src: "/brand/news/ndc-cross-river-north-campaign-flag-off-1.jpg",
+  width: 1536,
+  height: 1024,
+  alt: "Three NDC candidates in blue campaign shirts standing side by side and facing the camera, with supporters behind them at the Cross River North campaign flag off.",
+} as const satisfies CommunityImage;
+
+const ndcCrossRiverNorthFlagOffPost = {
+  id: "ndc-cross-river-north-campaign-flag-off",
+  title:
+    "NDC TAKES CAMPAIGN TO NORTHERN CROSS RIVER: AS JOHN UPAN ODEY, PATRICK AMAJAMA, AKAH PETER OTU, IDI EMMANUEL YAKUBU AND OTHER CANDIDATES LEAD CROSS RIVER NORTH CAMPAIGN FLAG OFF",
+  dateline: "23 December 2026",
+  body: [
+    "OGOJA, CROSS RIVER STATE - The Nigeria Democratic Congress (NDC) yesterday officially flagged off its campaign in Cross River North Senatorial District in Ogoja Local Government Area, with its governorship candidate, Mr John Upan Odey, and senatorial candidate, Hon. Patrick Amajama, leading the exercise.",
+    "The event attracted party supporters, stakeholders and candidates contesting various elective positions, marking the commencement of the party’s campaign activities across the five local government areas of Cross River North.",
+    "Other prominent candidates in attendance included Randy Peter Akah (Peter for Nigeria), the NDC candidate for Ogoja/Yala Federal Constituency; Hon. Idi Emmanuel Yakubu, candidate for Ogoja State Constituency; and Heartcooler Ukwu, candidate for Yala State Constituency.",
+    "As part of their engagements ahead of the campaign flag-off, the NDC leaders and candidates paid a royal visit to HRM/HRH Oti Mathias Odey Abua, Paramount Ruler of Ogoja Local Government Area, at his palace in Ojerim, Mbube, to seek his royal blessings and goodwill.",
+    "The delegation also visited HRM Ogamode Eje Ipuole, Paramount Ruler of Yala Local Government Area, at his palace in Okpoma, to receive his royal blessings and support as the party commenced its campaign activities across Cross River North.",
+    "In addition, the NDC leaders and candidates paid a courtesy visit to Chief Julius Abang at his residence in Oboso, Ogoja Local Government Area. Chief Abang is the father of Bernard Loyal Abang, the NDC Ogoja Chapter Chairman. The visit provided an opportunity to extend courtesies to the family and acknowledge its connection with the party’s local leadership.",
+    "These visits underscored the importance of maintaining meaningful relationships with traditional institutions, community leaders and custodians of the people’s culture and heritage.",
+    "The gathering brought together candidates and party stakeholders across the governorship, senatorial, federal constituency and state assembly levels, highlighting the party’s coordinated campaign structure.",
+    "The exercise also provided an opportunity for grassroots mobilisation, interaction among party stakeholders and engagement with supporters ahead of the forthcoming elections.",
+    "As the campaign progresses across Ogoja, Yala, Bekwarra, Obudu and Obanliku, issues including infrastructure, education, healthcare, agriculture, youth empowerment, employment and effective representation are expected to feature prominently in engagements with the electorate.",
+    "Beyond the enthusiasm surrounding the flag-off, the candidates have the responsibility of presenting practical policies, clearly defined priorities and credible development commitments that address the needs and aspirations of the people.",
+    "The successful flag-off in Ogoja marks the commencement of the NDC’s campaign activities across Cross River North, with attention now turning to sustained grassroots engagement, policy communication and direct interaction with voters across the five local government areas.",
+    "JOIN THE MOVEMENT; www.votejohnupanodey.com",
+    "JUO MEDIA",
+  ],
+  images: [
+    ndcCrossRiverNorthFlagOffLeadPhoto,
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-2.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "NDC supporters walking in a street procession through the town during the Cross River North campaign flag off.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-3.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "NDC candidates and supporters, including men in blue campaign shirts, walking together along a dirt road.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-4.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "NDC candidates in blue campaign shirts greeting supporters outdoors at the Cross River North campaign flag off.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-5.jpg",
+      width: 1600,
+      height: 900,
+      alt: "Party leaders and supporters seated at an outdoor meeting, with a table of bottled water in front of them.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-6.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "An NDC leader in a blue campaign shirt raising his hand on stage, surrounded by supporters making peace signs under a canopy.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-7.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "A man in traditional attire with a striped sash bowing in greeting, surrounded by NDC supporters in blue campaign shirts.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-8.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "NDC supporters standing together outdoors, including a man in a red shirt and red cap pointing ahead.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-9.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "A woman supporter in a patterned wrapper and headscarf walking with NDC supporters in blue campaign shirts.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-10.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "NDC candidates and supporters in conversation outdoors, including an older man in dark traditional attire.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-11.jpg",
+      width: 1600,
+      height: 900,
+      alt: "A crowd of NDC supporters walking along a road carrying party flags during the campaign flag off.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-12.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "Two men standing side by side, one in a blue campaign shirt and one in a white printed campaign shirt, with supporters behind them.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-13.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "A black SUV driving along a road in a campaign convoy, with motorcycles and supporters nearby.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-14.jpg",
+      width: 1600,
+      height: 1066,
+      alt: "NDC supporters gathered among market stalls during a campaign walk through the community.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-15.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "Campaign supporters and security personnel moving through a market during the Cross River North campaign flag off.",
+    },
+    {
+      src: "/brand/news/ndc-cross-river-north-campaign-flag-off-16.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "Supporters crowding around NDC candidates and holding up phones to take pictures at the campaign flag off.",
+    },
+  ],
+  ogImage: ndcCrossRiverNorthFlagOffLeadPhoto,
+} as const satisfies CommunityPost;
+
 /** News index and story pages. Homepage community gallery stays on communityPosts. */
 export const newsPosts = [
+  ndcCrossRiverNorthFlagOffPost,
   ndcCrossRiverCandidatesCalabarPost,
   apcHasFailedNigeriansPost,
   pvcCollectionNotice,
